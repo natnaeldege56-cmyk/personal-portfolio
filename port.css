@@ -1,0 +1,248 @@
+*{
+    background-color: #080d18
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position:fixed;
+    top:0;
+    left:0.1;
+    width: 100%;
+    z-index: 100%;
+}
+
+#name{
+    font-weight: bold;
+    color: #333;
+}
+
+nav{
+    display: flex;
+    gap: 24px;
+    position: sticky;
+    top: 0;
+    z-index:100;
+}
+nav a{
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    color:rgb(182, 182, 235);
+    
+
+}
+
+#home{
+    background-color: #080f25;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 80vh;
+    padding: 10px;
+    background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    border-radius: 15px;
+}
+.hero-content{
+    border-radius: 15px;
+    width: 100%;
+}
+
+.hero-content h1{
+    font-size: 45px;
+    text-align: center;
+    color: #322f2f;
+}
+.hero-content h2{
+    font-size: 30px;
+    color: #666;
+    text-align: center;
+}
+.hero-content p{
+    font-size: 20px;
+    color: #999;
+    text-align: center;
+}
+
+
+.me {
+    background-color: #080D18;
+    padding: 60px 40px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.about-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+.about-pic{
+    display: flex;
+    align-items: center;
+}
+
+.port-pic {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 20px;
+    margin-left:0.00001px;
+}
+
+.about-text {
+    flex: 1;
+    color: white;
+}
+
+.about-text h2 {
+    color: #60A5FA;
+    font-size: 32px;
+}
+
+.about-text p {
+    color: #D1DDF0;
+    font-size: 18px;
+    line-height: 1.7;
+}
+.skills{
+    color: #D1DDF0;  
+}
+.skill-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap:20px;
+
+    list-style: none;
+    padding: 0;
+}
+/*this part is for creating a box*/
+.skill-list li{
+    
+    background-color: #60A5FA;
+    color: #1e2a50;
+     padding: 12px 25px;
+     border: 1px solid #60A5FA;
+     border-radius: 5px;
+
+     font-size: 18px;
+     font-weight: bold;
+
+     transition: all 0.3s ease;
+     cursor: pointer;
+
+}
+
+.skill-list li:hover{
+    background-color: #170539;
+    color: rgb(74, 67, 98);
+    transform: translateY(-5px);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+}
+.project-item{
+    display: grid;
+   background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    color: rgb(23, 26, 53);
+     padding: 30px 25px;
+     border: 1px solid #60A5FA;
+     border-radius: 20px;
+
+     font-size: 18px;
+     font-weight: bold;
+}
+.project-item h3{
+    display:grid;
+    grid:10px;
+    background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    text-align: center;
+    color: rgb(127, 138, 233);
+}
+.project-item p{
+    background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    text-align: center;
+    color: rgb(127, 138, 233);
+}
+.project-item:hover{
+    transform: translatey(-5px);
+}
+
+.project-cont{
+    display: grid;
+    grid:10px;
+   background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    color: rgb(23, 26, 53);
+     padding: 30px 25px;
+     border: 1px solid #60A5FA;
+     border-radius: 20px;
+     
+     margin-top:10px;
+     font-size: 18px;
+     font-weight: bold;
+}
+.project-cont h3{
+    background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    text-align: center;
+    color: rgb(127, 138, 233);
+}
+.project-cont p{
+    background: linear-gradient(120deg,#080f25,#102b55,#0755a5);
+    text-align: center;
+    color: rgb(127, 138, 233);
+}
+
+.project-last :hover{
+    transform: translatey(-5px);
+}
+.contact {
+    background-color: #111C2E;
+    padding: 50px 20px;
+    text-align: center;
+    color: white;
+}
+
+.contact h2 {
+    color: #60A5FA;
+    font-size: 32px;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+
+    transition: 0.3s ease;
+}
+
+.contact-links a i {
+    font-size: 25px;
+    color: #60A5FA;
+}
+
+.contact-links a:hover {
+    color: #60A5FA;
+    transform: translateY(-5px);
+}
+
+.contact-links a:hover i {
+    color: white;
+}
